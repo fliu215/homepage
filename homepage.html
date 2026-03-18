@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fei Liu</title>
+  <style>
+    :root {
+      --bg: #f7f8fb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --line: #e5e7eb;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+      --maxw: 920px;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      color: var(--text);
+      background: linear-gradient(180deg, #f9fbff 0%, #f7f8fb 100%);
+      line-height: 1.65;
+    }
+
+    .wrap {
+      max-width: var(--maxw);
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 32px;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.1;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin-top: 4px;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .pill {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid #dbeafe;
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 0.95rem;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 10px;
+    }
+
+    .links a,
+    .button {
+      text-decoration: none;
+      color: white;
+      background: var(--accent);
+      padding: 10px 14px;
+      border-radius: 12px;
+      font-weight: 600;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+      display: inline-block;
+    }
+
+    .links a.secondary {
+      background: white;
+      color: var(--text);
+      border: 1px solid var(--line);
+    }
+
+    .links a:hover,
+    .button:hover {
+      transform: translateY(-1px);
+      opacity: 0.95;
+    }
+
+    .grid {
+      margin-top: 18px;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.25rem;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    .muted { color: var(--muted); }
+
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    li + li { margin-top: 8px; }
+
+    .pub {
+      border-top: 1px solid var(--line);
+      padding-top: 14px;
+      margin-top: 14px;
+    }
+
+    .pub:first-of-type {
+      border-top: none;
+      padding-top: 0;
+      margin-top: 0;
+    }
+
+    .pub-title {
+      font-weight: 700;
+    }
+
+    .pub-meta {
+      color: var(--muted);
+      font-size: 0.96rem;
+      margin-top: 4px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-top: 28px;
+    }
+
+    .note {
+      margin-top: 18px;
+      padding: 14px 16px;
+      background: #fff7ed;
+      border: 1px solid #fed7aa;
+      color: #9a3412;
+      border-radius: 16px;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 760px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+      .hero,
+      .card {
+        padding: 20px;
+        border-radius: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <div>
+        <h1>Fei Liu</h1>
+        <div class="subtitle">Master's Student / Researcher in Speech, Audio, and Machine Learning</div>
+      </div>
+
+      <div class="pill-row">
+        <span class="pill">Speech Processing</span>
+        <span class="pill">Audio Enhancement</span>
+        <span class="pill">Machine Learning</span>
+        <span class="pill">Multimodal Learning</span>
+      </div>
+
+      <p>
+        I am currently affiliated with <strong>University of Science and Technology of China</strong>. My research interests include
+        speech enhancement, robust audio modeling, and machine learning for speech and multimedia understanding.
+      </p>
+
+      <div class="links">
+        <a href="mailto:fliu215@mail.ustc.edu.cn">Email</a>
+        <a class="secondary" href="https://scholar.google.com.hk/citations?user=BKtcztl" target="_blank" rel="noreferrer">Google Scholar</a>
+        <a class="secondary" href="https://orcid.org/0009-0003-6440-4995" target="_blank" rel="noreferrer">ORCID</a>
+      </div>
+
+      
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>About</h2>
+        <p>
+          My research interests include speech enhancement, audio signal processing,
+          robust speech modeling, and machine learning for speech and multimedia tasks.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>Contact</h2>
+        <p><strong>Affiliation:</strong> University of Science and Technology of China</p>
+        <p><strong>Email:</strong> fliu215@mail.ustc.edu.cn</p>
+        
+      </div>
+    </section>
+
+    <section class="card" style="margin-top: 18px;">
+      <h2>Research Interests</h2>
+      <ul>
+        <li>Speech enhancement and noise-robust speech processing</li>
+        <li>Audio generation and discrete representation learning</li>
+        <li>Robust machine learning for speech and multimedia tasks</li>
+        <li>Cross-domain and real-world generalization</li>
+      </ul>
+    </section>
+
+    <section class="card" style="margin-top: 18px;">
+      <h2>Selected Publication</h2>
+      <div class="pub">
+        <div class="pub-title">Universal Discrete-Domain Speech Enhancement</div>
+        <div class="pub-meta">Fei Liu, Yang Ai, Ye-Xin Lu, Rui-Chen Zheng, Hui-Peng Du, Zhen-Hua Ling</div>
+        <div class="pub-meta">IEEE/ACM Transactions on Audio, Speech, and Language Processing, 2026</div>
+      </div>
+    </section>
+
+    <footer>
+      © Fei Liu
+    </footer>
+  </div>
+</body>
+</html>
